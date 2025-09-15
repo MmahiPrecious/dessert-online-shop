@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javasript Practice</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        .js-subscribe-btn {
+            background-color: black;
+            color: white;
+            padding : 12px 25px;
+            border-radius: 40px;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 30px ;
+        }
+
+        .is-subscribed {
+            background-color: rgba(221, 215, 215, 0.503);
+            color: black;
+        }
+
+        .cost-input {
+            font-size: 15px;
+            padding: 10px;
+        }
+
+        .calculate-btn {
+            background-color: green;
+            padding: 12px 15px;
+            color: white;
+            border: none;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .todo-grid, .todo-input-grid {
+            display: grid;
+            grid-template-columns: 200px 150px 100px;
+            gap: 10px;
+            margin-top: 10px;
+            font-size: 15px;
+            align-items: center;
+        }
+
+        .todo-input-grid {
+            align-items: stretch;
+        }
+
+        .todo-input,  .todo-date-input {
+            padding: 6px;
+            font-size: 15px;
+        }
+
+        .add-btn {
+            background-color: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .delete-btn {
+            background-color: rgb(155, 6, 6);
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 15px;
+            padding: 6px;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <button onclick="
+       console.log(`Cart Quantity: ${cartQuantity}`); 
+        ">Show Quantity</button>
+    <button onclick="
+        cartQuantity ++;
+        console.log(`Cart Quantity: ${cartQuantity}`);  
+    ">Add to Cart</button>
+
+    <button onclick="
+        cartQuantity += 2;
+        console.log(`Cart Quantity: ${cartQuantity}`);
+    ">+2</button>
+
+    <button onclick="
+        cartQuantity += 3;
+        console.log(`Cart Quantity: ${cartQuantity}`);
+    ">+3</button>
+
+    <button onclick="
+        cartQuantity --;
+        console.log(`Cart Quantity: ${cartQuantity}`);
+    ">Remove from cart</button>
+
+    <button onclick="
+        cartQuantity = 0;
+        console.log('Cart was reset.')
+        console.log(`Cart Quantity: ${cartQuantity}`);
+    ">Reset Cart</button>
+
+
+
+<button onclick="
+    calculation += '1';
+    console.log(calculation);
+">1</button>
+<button onclick="
+    calculation += '2';
+    console.log(calculation);
+">2</button>
+<button onclick="
+    calculation += '3';
+    console.log(calculation);
+">3</button>
+<button onclick="
+    calculation += ' + ';
+    console.log(calculation);
+">+</button>
+<button onclick="
+    calculation = eval(calculation);
+    console.log(calculation);
+">=</button>
+
+
+
+<p>Rock Paper Scissors</p>
+
+<button onclick="
+    playGame('Rock');
+">Rock</button>
+
+<button onclick="
+    playGame('Paper');
+">Paper</button>
+
+<button onclick="
+   playGame('Scissors');
+">Scissors</button>
+
+<button onclick="
+  score.wins = 0;
+  score.losses = 0;
+  score.ties = 0;
+ localStorage.removeItem('score');  
+">Reset Score</button>
+
+
+<p>YouTube Subscribe Button</p>
+<button onclick="
+   subscribe();
+" class="js-subscribe-btn">Subscribe</button>
+
+<p>Amazon Shipping Calculator</p>
+<input class="js-cost-input cost-input" onkeydown=" 
+   handleCostKeyDown(event); 
+"type="text" placeholder="Cost of order">
+
+<button onclick="
+    calculateTotal();
+" class="calculate-btn">Calculate</button>
+
+<p class="js-total-cost"></p>
+
+<button class="js-heads" onclick="
+    playGame1('heads');
+">heads</button>
+
+<button onclick="
+    playGame1('tails');
+">tails</button>
+<p class="js-wins"></p>
+
+
+<input type="text" class="js-name-input" placeholder="Enter your name" onkeydown="
+handleNameKeyDown(event)";>
+
+<button onclick="
+    inputName();
+">Submit</button>
+<p class="js-name-display"></p>
+
+<p>ToDo List</p>
+
+<div class="todo-input-grid">
+<input type="text" placeholder="ToDo name" class="js-todo-input todo-input">
+<input type="date" class="js-todo-date-input todo-date-input">
+<button class="add-btn" onclick="
+    addToDo();
+">Add</button>
+</div>
+
+<div class="js-todo-list todo-grid">text</div>
+
+<script src="./index.js"></script>
+</body>
+</html>

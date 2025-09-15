@@ -1,0 +1,42 @@
+body{
+    background-image: url(Shop-Products-Page-main/assets/bg-images/bg-03.jpg);
+    background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat; 
+    background-attachment: fixed;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  body > * {
+    position: relative;
+    z-index: 10;
+  }
+
+div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.bg-image{
+    width: 30px;
+    height: 30px;
+}
+
+#add-to-cart-hover:hover{ 
+color: rgb(238, 42, 7);
+transition : all 0.3s ease-in-out;
+   
+  
+}
+
+
+ 

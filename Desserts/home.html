@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dessert Challenge</title>
+    <link rel="stylesheet" href="home.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="p-4 sm:p-10 lg:flex gap-10 bg-black/30">
+
+    <section class="flex-1">
+        <header class="flex justify-between items-center">
+            <h1 class="text-3xl font-bold mb-4 text-gray-100 text-shadow-lg">Desserts</h1>
+            <div class="relative">
+                <img src="Shop-Products-Page-main/assets/images/shopping-cart-one.svg" alt="" class="bg-image ">
+
+                <span id ="span-container-js" class="w-[30px] h-[30px] text-center text-lg rounded-full bg-red-700 absolute left-4 -top-4 text-white">0</span>
+            </div>
+        </header>
+
+        <main id="items-grid-js" class=" grid sm:grid-cols-2 xl:grid-cols-3 gap-x-6 gap-y-10">
+            
+        </main>
+    </section>
+   
+    <div class="flex flex-col w-full max-w-96 mt-10 lg:mt-0">
+        <section  class="flex flex-col border-black rounded-lg bg-white shadow-[0_2px_2px_rgba(0,0,0,0.5)]">
+            <p id="cart-value-js" class="pt-2 pl-4 text-xl text-red-700 font-bold ">
+                Your Cart(0)
+            </p>
+    
+            <div class="js-cart-order flex p-4 items-center">
+                <div id="cart-element" class="flex flex-col"></div>
+                
+                <div id="remove-item-btn"></div>
+            </div>
+            
+            
+            
+            <div class="flex justify-center items-center gap-2 border border-black rounded-xl my-2 mx-4 px-6 py-3 ">
+                <img src="Shop-Products-Page-main/assets/images/icon-carbon-neutral.svg" alt="">
+                <p class="text-xs text-center">This is a <b>carbon-neutral</b> delivery</p>
+            </div>
+    
+            <button class="js-confirm-btn text-center bg-red-700 my-8 mx-6 px-6 py-3 rounded-full text-white">Confirm Order</button>
+            
+        </section>
+    </div>
+
+    <div class="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 w-full max-w-96 mx-auto h-40 border border-black rounded-lg bg-white shadow-[0_2px_2px_rgba(0,0,0,0.5)] hidden" id="order-confirmation-div">
+        <div class="flex flex-col items-center justify-center h-full gap-4 mx-auto">
+            <img src="Shop-Products-Page-main/assets/images/icon-order-confirmed.svg" alt="">
+            <p class="text-lg font-bold text-black text-center">Order Confirmed!
+                <br>Thank you for your purchase.
+            </p>
+        </div>
+
+    </div>
+
+
+    <script type="module" src="./home.js"></script>
+</body>
+</html>
